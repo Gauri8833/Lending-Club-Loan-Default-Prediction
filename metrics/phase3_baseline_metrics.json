@@ -1,0 +1,80 @@
+{
+  "model": "LogisticRegression(class_weight='balanced', max_iter=1000, random_state=42)",
+  "dataset": "loan_data (2).csv",
+  "random_state": 42,
+  "split": {
+    "train_rows": 7662,
+    "test_rows": 1916,
+    "train_positive_rate": 0.16001044113808405,
+    "test_positive_rate": 0.16022964509394572
+  },
+  "num_transformed_features": 19,
+  "transformed_feature_names": [
+    "num__credit.policy",
+    "num__int.rate",
+    "num__installment",
+    "num__log.annual.inc",
+    "num__dti",
+    "num__fico",
+    "num__days.with.cr.line",
+    "num__revol.bal",
+    "num__revol.util",
+    "num__inq.last.6mths",
+    "num__delinq.2yrs",
+    "num__pub.rec",
+    "cat__purpose_all_other",
+    "cat__purpose_credit_card",
+    "cat__purpose_debt_consolidation",
+    "cat__purpose_educational",
+    "cat__purpose_home_improvement",
+    "cat__purpose_major_purchase",
+    "cat__purpose_small_business"
+  ],
+  "cv_5fold_train": {
+    "roc_auc": {
+      "mean": 0.6770210747324604,
+      "std": 0.005832172282472225
+    },
+    "pr_auc": {
+      "mean": 0.2908333099024644,
+      "std": 0.017932098537654064
+    },
+    "precision": {
+      "mean": 0.24403170484139963,
+      "std": 0.004642970307015428
+    },
+    "recall": {
+      "mean": 0.597033349925336,
+      "std": 0.02139228052371268
+    },
+    "f1": {
+      "mean": 0.3463676235432106,
+      "std": 0.00674960738472267
+    }
+  },
+  "test_metrics": {
+    "confusion_matrix": [
+      [
+        1052,
+        557
+      ],
+      [
+        131,
+        176
+      ]
+    ],
+    "tn": 1052,
+    "fp": 557,
+    "fn": 131,
+    "tp": 176,
+    "precision_class_1": 0.24010914051841747,
+    "recall_class_1": 0.5732899022801303,
+    "f1_class_1": 0.3384615384615385,
+    "roc_auc": 0.6844439765731442,
+    "pr_auc": 0.30289516941702255
+  },
+  "artifacts": {
+    "preprocessor": "models\\preprocessor.joblib",
+    "pipeline": "models\\baseline_logreg_pipeline.joblib"
+  }
+}

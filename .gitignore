@@ -1,0 +1,33 @@
+# Raw datasets (kept locally; never uploaded to GitHub)
+Lending_Dataset/
+*.csv
+
+# Python caches & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Secrets, credentials & environment variables
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*secret*
+*credentials*
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log

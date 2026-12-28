@@ -1,0 +1,333 @@
+{
+  "best_model_name": "LogisticRegression",
+  "optimal_threshold_oof_f1": 0.55,
+  "lightgbm_installed": false,
+  "stage1_cv_comparison": {
+    "raw_features": {
+      "LogisticRegression": {
+        "roc_auc": {
+          "mean": 0.6770210747324604,
+          "std": 0.005832172282472225
+        },
+        "pr_auc": {
+          "mean": 0.2908333099024644,
+          "std": 0.017932098537654064
+        },
+        "precision": {
+          "mean": 0.24403170484139963,
+          "std": 0.004642970307015428
+        },
+        "recall": {
+          "mean": 0.597033349925336,
+          "std": 0.02139228052371268
+        },
+        "f1": {
+          "mean": 0.3463676235432106,
+          "std": 0.00674960738472267
+        }
+      },
+      "RandomForest": {
+        "roc_auc": {
+          "mean": 0.6493249893401385,
+          "std": 0.009039489298551875
+        },
+        "pr_auc": {
+          "mean": 0.2647203764902735,
+          "std": 0.01933375030201142
+        },
+        "precision": {
+          "mean": 0.76,
+          "std": 0.248014336503177
+        },
+        "recall": {
+          "mean": 0.009789281566285052,
+          "std": 0.004165088413800028
+        },
+        "f1": {
+          "mean": 0.01930333070560943,
+          "std": 0.008143562667169285
+        }
+      },
+      "XGBoost": {
+        "roc_auc": {
+          "mean": 0.6533007382921898,
+          "std": 0.011700497768938768
+        },
+        "pr_auc": {
+          "mean": 0.271898996520196,
+          "std": 0.013487586275114325
+        },
+        "precision": {
+          "mean": 0.246428407041897,
+          "std": 0.004236448510997873
+        },
+        "recall": {
+          "mean": 0.4894076655052265,
+          "std": 0.02073490456655464
+        },
+        "f1": {
+          "mean": 0.3277432143982263,
+          "std": 0.00808754849011583
+        }
+      }
+    },
+    "engineered_features": {
+      "LogisticRegression": {
+        "roc_auc": {
+          "mean": 0.6798453147419753,
+          "std": 0.007484810338102439
+        },
+        "pr_auc": {
+          "mean": 0.29351596165298116,
+          "std": 0.02282283766281876
+        },
+        "precision": {
+          "mean": 0.2434027735536946,
+          "std": 0.004254337435956518
+        },
+        "recall": {
+          "mean": 0.6133598805375808,
+          "std": 0.014421428158907042
+        },
+        "f1": {
+          "mean": 0.3484650278225225,
+          "std": 0.005576695418015338
+        }
+      },
+      "RandomForest": {
+        "roc_auc": {
+          "mean": 0.6585679818454615,
+          "std": 0.013194082350616069
+        },
+        "pr_auc": {
+          "mean": 0.2745631864666789,
+          "std": 0.025812143544073015
+        },
+        "precision": {
+          "mean": 0.7066666666666668,
+          "std": 0.3122676914301432
+        },
+        "recall": {
+          "mean": 0.009785963165754107,
+          "std": 0.006104868590694467
+        },
+        "f1": {
+          "mean": 0.019226272264258666,
+          "std": 0.01189809260815472
+        }
+      },
+      "XGBoost": {
+        "roc_auc": {
+          "mean": 0.6634650154696901,
+          "std": 0.015739417021123785
+        },
+        "pr_auc": {
+          "mean": 0.2819792310444814,
+          "std": 0.019344013633059553
+        },
+        "precision": {
+          "mean": 0.2580595361632879,
+          "std": 0.010476630281472903
+        },
+        "recall": {
+          "mean": 0.5024655715944915,
+          "std": 0.016526599484202546
+        },
+        "f1": {
+          "mean": 0.34098183185125225,
+          "std": 0.01289631557932604
+        }
+      }
+    }
+  },
+  "stage2_tuning_cv": {
+    "LogisticRegression": {
+      "best_cv_roc_auc": 0.6798585276235849,
+      "best_cv_pr_auc": 0.2925723632469257,
+      "best_params": {
+        "classifier__solver": "liblinear",
+        "classifier__C": 5.0
+      }
+    },
+    "RandomForest": {
+      "best_cv_roc_auc": 0.6736120754586571,
+      "best_cv_pr_auc": 0.2922015773099994,
+      "best_params": {
+        "classifier__n_estimators": 350,
+        "classifier__min_samples_split": 20,
+        "classifier__min_samples_leaf": 8,
+        "classifier__max_features": 0.4,
+        "classifier__max_depth": null
+      }
+    },
+    "XGBoost": {
+      "best_cv_roc_auc": 0.6753769045018747,
+      "best_cv_pr_auc": 0.2918695965155861,
+      "best_params": {
+        "classifier__subsample": 0.85,
+        "classifier__reg_lambda": 5.0,
+        "classifier__n_estimators": 400,
+        "classifier__min_child_weight": 1,
+        "classifier__max_depth": 3,
+        "classifier__learning_rate": 0.01,
+        "classifier__colsample_bytree": 0.7
+      }
+    }
+  },
+  "stage4_test_results": {
+    "LogisticRegression_default_0.50": {
+      "threshold": 0.5,
+      "roc_auc": 0.6794355042786606,
+      "pr_auc": 0.28730059687737836,
+      "precision_class_1": 0.24468085106382978,
+      "recall_class_1": 0.5993485342019544,
+      "f1_class_1": 0.34749763928234184,
+      "confusion_matrix": [
+        [
+          1041,
+          568
+        ],
+        [
+          123,
+          184
+        ]
+      ],
+      "tn": 1041,
+      "fp": 568,
+      "fn": 123,
+      "tp": 184
+    },
+    "RandomForest_default_0.50": {
+      "threshold": 0.5,
+      "roc_auc": 0.6603632255857219,
+      "pr_auc": 0.26998413124391724,
+      "precision_class_1": 0.2995391705069124,
+      "recall_class_1": 0.21172638436482086,
+      "f1_class_1": 0.2480916030534351,
+      "confusion_matrix": [
+        [
+          1457,
+          152
+        ],
+        [
+          242,
+          65
+        ]
+      ],
+      "tn": 1457,
+      "fp": 152,
+      "fn": 242,
+      "tp": 65
+    },
+    "XGBoost_default_0.50": {
+      "threshold": 0.5,
+      "roc_auc": 0.6642946941370101,
+      "pr_auc": 0.28086888399457594,
+      "precision_class_1": 0.24651810584958217,
+      "recall_class_1": 0.5765472312703583,
+      "f1_class_1": 0.34536585365853656,
+      "confusion_matrix": [
+        [
+          1068,
+          541
+        ],
+        [
+          130,
+          177
+        ]
+      ],
+      "tn": 1068,
+      "fp": 541,
+      "fn": 130,
+      "tp": 177
+    },
+    "LogisticRegression_optimized_0.55": {
+      "threshold": 0.55,
+      "roc_auc": 0.6794355042786606,
+      "pr_auc": 0.28730059687737836,
+      "precision_class_1": 0.2564102564102564,
+      "recall_class_1": 0.4560260586319218,
+      "f1_class_1": 0.32825322391559203,
+      "confusion_matrix": [
+        [
+          1203,
+          406
+        ],
+        [
+          167,
+          140
+        ]
+      ],
+      "tn": 1203,
+      "fp": 406,
+      "fn": 167,
+      "tp": 140
+    }
+  },
+  "top_15_features": [
+    {
+      "feature": "int.rate",
+      "importance": 2.144319831966997
+    },
+    {
+      "feature": "fico_x_int_rate",
+      "importance": 1.921614573874949
+    },
+    {
+      "feature": "fico",
+      "importance": 0.842514403215016
+    },
+    {
+      "feature": "purpose_small_business",
+      "importance": 0.5768231142158683
+    },
+    {
+      "feature": "purpose_credit_card",
+      "importance": 0.43290348187874605
+    },
+    {
+      "feature": "purpose_major_purchase",
+      "importance": 0.4041368043490635
+    },
+    {
+      "feature": "purpose_debt_consolidation",
+      "importance": 0.21237090981210602
+    },
+    {
+      "feature": "log.annual.inc",
+      "importance": 0.20742414269803783
+    },
+    {
+      "feature": "purpose_home_improvement",
+      "importance": 0.19220615066435068
+    },
+    {
+      "feature": "inq.last.6mths",
+      "importance": 0.15709826872107685
+    },
+    {
+      "feature": "credit.policy",
+      "importance": 0.13916720448371922
+    },
+    {
+      "feature": "annual_inc",
+      "importance": 0.13783038921154106
+    },
+    {
+      "feature": "installment_to_income",
+      "importance": 0.13554246959211697
+    },
+    {
+      "feature": "has_derogatory",
+      "importance": 0.12423505811320111
+    },
+    {
+      "feature": "delinq.2yrs",
+      "importance": 0.1200794993321484
+    }
+  ],
+  "artifacts": {
+    "best_model": "models\\phase4_best_model_pipeline.joblib",
+    "figures_dir": "reports\\figures"
+  }
+}

@@ -1,0 +1,272 @@
+{
+  "shap_version": "0.51.0",
+  "background_rows": 7662,
+  "explained_test_rows": 1916,
+  "phase4_base_value_log_odds": -0.1871784683403181,
+  "phase4_top_15_global_shap": [
+    {
+      "feature": "int.rate",
+      "mean_abs_shap": 1.7433367775057762
+    },
+    {
+      "feature": "fico_x_int_rate",
+      "mean_abs_shap": 1.526758669720203
+    },
+    {
+      "feature": "fico",
+      "mean_abs_shap": 0.7008543933114214
+    },
+    {
+      "feature": "log.annual.inc",
+      "mean_abs_shap": 0.15820087531164925
+    },
+    {
+      "feature": "purpose_credit_card",
+      "mean_abs_shap": 0.10982553469291502
+    },
+    {
+      "feature": "inq.last.6mths",
+      "mean_abs_shap": 0.10894906168816736
+    },
+    {
+      "feature": "credit.policy",
+      "mean_abs_shap": 0.10541131264889837
+    },
+    {
+      "feature": "purpose_debt_consolidation",
+      "mean_abs_shap": 0.10200675798542953
+    },
+    {
+      "feature": "installment_to_income",
+      "mean_abs_shap": 0.10165451301917956
+    },
+    {
+      "feature": "has_derogatory",
+      "mean_abs_shap": 0.10100082659697143
+    },
+    {
+      "feature": "log_inq_last_6mths",
+      "mean_abs_shap": 0.09307323094914122
+    },
+    {
+      "feature": "revol.util",
+      "mean_abs_shap": 0.09113788901965453
+    },
+    {
+      "feature": "annual_inc",
+      "mean_abs_shap": 0.08379257736271742
+    },
+    {
+      "feature": "installment",
+      "mean_abs_shap": 0.08156222304494574
+    },
+    {
+      "feature": "delinq.2yrs",
+      "mean_abs_shap": 0.08066533293879416
+    }
+  ],
+  "phase3_top_15_global_shap": [
+    {
+      "feature": "fico",
+      "mean_abs_shap": 0.2625774724642236
+    },
+    {
+      "feature": "log.annual.inc",
+      "mean_abs_shap": 0.20107665254884874
+    },
+    {
+      "feature": "installment",
+      "mean_abs_shap": 0.18452803964957362
+    },
+    {
+      "feature": "inq.last.6mths",
+      "mean_abs_shap": 0.1588045096828602
+    },
+    {
+      "feature": "purpose_credit_card",
+      "mean_abs_shap": 0.11090864309424232
+    },
+    {
+      "feature": "purpose_debt_consolidation",
+      "mean_abs_shap": 0.1064606688803946
+    },
+    {
+      "feature": "credit.policy",
+      "mean_abs_shap": 0.08818431287752718
+    },
+    {
+      "feature": "purpose_small_business",
+      "mean_abs_shap": 0.08033683205840826
+    },
+    {
+      "feature": "revol.util",
+      "mean_abs_shap": 0.07694697788370164
+    },
+    {
+      "feature": "int.rate",
+      "mean_abs_shap": 0.06932669422070775
+    },
+    {
+      "feature": "revol.bal",
+      "mean_abs_shap": 0.06102429153151981
+    },
+    {
+      "feature": "days.with.cr.line",
+      "mean_abs_shap": 0.045022085808824205
+    },
+    {
+      "feature": "purpose_all_other",
+      "mean_abs_shap": 0.029903351593132364
+    },
+    {
+      "feature": "purpose_major_purchase",
+      "mean_abs_shap": 0.027615688344294745
+    },
+    {
+      "feature": "delinq.2yrs",
+      "mean_abs_shap": 0.025574554062809233
+    }
+  ],
+  "high_risk_borrower_example": {
+    "test_row_position": 1562,
+    "actual_not_fully_paid": 1,
+    "predicted_default_probability": 0.8908878161738092,
+    "base_value_log_odds": -0.1871784683403181,
+    "predicted_log_odds": 2.099841949399404,
+    "raw_features": {
+      "credit.policy": 0.0,
+      "purpose": "debt_consolidation",
+      "int.rate": 0.1355,
+      "installment": 485.63,
+      "log.annual.inc": 10.33136626,
+      "dti": 12.91,
+      "fico": 667.0,
+      "days.with.cr.line": 4079.958333,
+      "revol.bal": 10442.0,
+      "revol.util": 52.2,
+      "inq.last.6mths": 15.0,
+      "delinq.2yrs": 0.0,
+      "pub.rec": 0.0
+    },
+    "top_risk_increasing_drivers": [
+      {
+        "feature": "fico",
+        "shap_value": 0.9997132234479389
+      },
+      {
+        "feature": "inq.last.6mths",
+        "shap_value": 0.9836156914723804
+      },
+      {
+        "feature": "fico_x_int_rate",
+        "shap_value": 0.5604788567214832
+      },
+      {
+        "feature": "installment_to_income",
+        "shap_value": 0.38561814084884055
+      },
+      {
+        "feature": "log_inq_last_6mths",
+        "shap_value": 0.3590336870215705
+      }
+    ],
+    "top_risk_decreasing_drivers": [
+      {
+        "feature": "int.rate",
+        "shap_value": -1.1324609079244756
+      },
+      {
+        "feature": "inq_per_year_cr",
+        "shap_value": -0.19162945958558447
+      },
+      {
+        "feature": "purpose_debt_consolidation",
+        "shap_value": -0.1337936731816268
+      },
+      {
+        "feature": "annual_inc",
+        "shap_value": -0.10151485398130883
+      },
+      {
+        "feature": "has_derogatory",
+        "shap_value": -0.06952965471796702
+      }
+    ]
+  },
+  "low_risk_borrower_example": {
+    "test_row_position": 1810,
+    "actual_not_fully_paid": 0,
+    "predicted_default_probability": 0.06676384916022046,
+    "base_value_log_odds": -0.1871784683403181,
+    "predicted_log_odds": -2.6374965241581574,
+    "raw_features": {
+      "credit.policy": 1.0,
+      "purpose": "credit_card",
+      "int.rate": 0.0743,
+      "installment": 155.38,
+      "log.annual.inc": 11.15625052,
+      "dti": 4.56,
+      "fico": 812.0,
+      "days.with.cr.line": 9809.0,
+      "revol.bal": 813.0,
+      "revol.util": 1.0,
+      "inq.last.6mths": 0.0,
+      "delinq.2yrs": 0.0,
+      "pub.rec": 0.0
+    },
+    "top_risk_increasing_drivers": [
+      {
+        "feature": "int.rate",
+        "shap_value": 3.7755914654894376
+      },
+      {
+        "feature": "purpose_debt_consolidation",
+        "shap_value": 0.07857723663047922
+      },
+      {
+        "feature": "log_revol_bal",
+        "shap_value": 0.057116771362898854
+      },
+      {
+        "feature": "days.with.cr.line",
+        "shap_value": 0.055413188114246094
+      },
+      {
+        "feature": "credit_line_years",
+        "shap_value": 0.05541318811410984
+      }
+    ],
+    "top_risk_decreasing_drivers": [
+      {
+        "feature": "fico_x_int_rate",
+        "shap_value": -3.0124731954451454
+      },
+      {
+        "feature": "fico",
+        "shap_value": -2.22158494099542
+      },
+      {
+        "feature": "purpose_credit_card",
+        "shap_value": -0.3636389247781467
+      },
+      {
+        "feature": "revol.util",
+        "shap_value": -0.15539345004832322
+      },
+      {
+        "feature": "installment_to_income",
+        "shap_value": -0.12043501649739591
+      }
+    ]
+  },
+  "generated_plots": [
+    "phase5_dependence_fico.png",
+    "phase5_dependence_inq_last_6mths.png",
+    "phase5_dependence_int_rate.png",
+    "phase5_global_bar_phase4.png",
+    "phase5_phase3_vs_phase4_global_comparison.png",
+    "phase5_summary_beeswarm_phase4.png",
+    "phase5_waterfall_high_risk_borrower.png",
+    "phase5_waterfall_low_risk_borrower.png"
+  ]
+}

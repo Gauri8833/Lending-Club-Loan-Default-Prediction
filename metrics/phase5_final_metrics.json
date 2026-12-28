@@ -1,0 +1,65 @@
+{
+  "selected_model": "Phase 4 Tuned LogisticRegression (class_weight='balanced', C=5.0, solver='liblinear')",
+  "selection_basis": "Highest 5-fold Stratified CV ROC-AUC (0.6799) & PR-AUC (0.2926) on X_train",
+  "dataset": "loan_data (2).csv",
+  "split": {
+    "train_rows": 7662,
+    "test_rows": 1916,
+    "random_state": 42
+  },
+  "holdout_evaluation": {
+    "threshold_0.50": {
+      "threshold": 0.5,
+      "roc_auc": 0.6794355042786606,
+      "pr_auc": 0.28730059687737836,
+      "brier_score": 0.22061025602852538,
+      "precision_class_1": 0.24468085106382978,
+      "recall_class_1": 0.5993485342019544,
+      "f1_class_1": 0.34749763928234184,
+      "accuracy": 0.6393528183716075,
+      "confusion_matrix": [
+        [
+          1041,
+          568
+        ],
+        [
+          123,
+          184
+        ]
+      ],
+      "tn": 1041,
+      "fp": 568,
+      "fn": 123,
+      "tp": 184
+    },
+    "threshold_0.55": {
+      "threshold": 0.55,
+      "roc_auc": 0.6794355042786606,
+      "pr_auc": 0.28730059687737836,
+      "brier_score": 0.22061025602852538,
+      "precision_class_1": 0.2564102564102564,
+      "recall_class_1": 0.4560260586319218,
+      "f1_class_1": 0.32825322391559203,
+      "accuracy": 0.7009394572025052,
+      "confusion_matrix": [
+        [
+          1203,
+          406
+        ],
+        [
+          167,
+          140
+        ]
+      ],
+      "tn": 1203,
+      "fp": 406,
+      "fn": 167,
+      "tp": 140
+    }
+  },
+  "artifacts": {
+    "final_model_pipeline": "models\\final_model_pipeline.joblib",
+    "final_preprocessor": "models\\final_preprocessor.joblib",
+    "summary_plot": "reports\\figures\\phase5_final_evaluation_summary.png"
+  }
+}
